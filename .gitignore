@@ -1,0 +1,25 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.coverage
+.pytest_cache/
+
+# Secrets
+.env
+
+# Personal data
+chats/
+examples/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+
+# Vite/Vue assets (generated)
+frontend/src/assets/hero.png
+frontend/src/assets/vite.svg
+frontend/src/assets/vue.svg
+frontend/public/icons.svg
